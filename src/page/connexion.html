@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .inscription{
+                display: block;
+                justify-content: center;
+                text-align: center;
+                align-items: center;
+                input{
+                    background-color: rgba(192, 192, 192, 0.5);
+                    border: none;
+                    height: 50px;
+                    width: 450px;
+                    outline: none;
+                    padding-left: 20px;
+                    font-size: 1rem;
+                    border-radius: 15px;
+                }
+                .close{
+                    background: #000;
+                    margin-top: 33px;
+                    width: 55px;
+                    height: 33px;
+                    color: #fff;
+                    border-radius: 5px;
+                    cursor: pointer;
+                }
+                .btn3{
+                    color: #fff;
+                    background-color: rgba(0, 0, 0, 0.979);
+                    border: none;
+                    height: 50px;
+                    width: 470px;
+                    outline: none;
+                    padding-left: 20px;
+                    font-size: 1rem;
+                    border-radius: 15px;
+                    cursor: pointer;
+                }
+                .btn4{
+                    background-color: rgba(192, 192, 192, 0.5);
+                    cursor: pointer;
+                    border: none;
+                    height: 50px;
+                    width: 470px;
+                    outline: none;
+                    padding-left: 20px;
+                    font-size: 1rem;
+                    border-radius: 15px;
+                }
+            }
+    </style>
+    
+          <div class="inscription">
+            <h4>Indiquez votre numéro de téléphone <br> ou votre adresse email</h4><br><br>
+                <input type="text" placeholder="Saisissez un numéro de téléphone ou une adresse email"><br><br>
+                <button type="button" class="btn3">Continuer</button><br><br>
+                <span>--------------------- ou --------------------</span><br><br>
+                <button type="button" class="btn4">Continuer avec Google</button><br><br>
+                <button type="button" class="btn4">Continuer avec Apple</button><br><br>
+                <button type="button" class="btn4">Continuer avec Facebook</button><br><br>
+            <h4>Connectez -vous avec un QR code</h4>
+
+            <p>un paragraphe un paragraphe un paragraphe <br> un paragraphe un paragraphe un <br> paragraphe un paragraphe un <br> paragraphe un paragraphe </p>
+            <br><br>
+            <span class="close" @click="closeModal">Fremer</span>
+          </div>
+</body>
+</html>
